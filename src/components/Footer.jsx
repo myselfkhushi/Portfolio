@@ -44,6 +44,14 @@ const Footer = () => {
           >
             Email
           </a>
+          <a
+            href="https://wa.me/918824844619"
+            target="_blank"
+            rel="noreferrer"
+            className="text-emerald-600 hover:text-emerald-500 font-semibold transition-colors"
+          >
+            WhatsApp
+          </a>
           <button
             onClick={scrollToTop}
             className="px-3 py-1 rounded bg-zinc-200 text-zinc-700 hover:text-zinc-950 hover:bg-zinc-300 transition-colors cursor-pointer"
